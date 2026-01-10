@@ -17,3 +17,5 @@ router.post('/login', (req, res) => {
     // TODO: Implement login
     res.json({ success: true });
 });
+
+module.exports = router;
