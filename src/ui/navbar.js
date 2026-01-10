@@ -10,3 +10,5 @@ function createNavbar() {
         </nav>
     `;
 }
+
+module.exports = createNavbar;
