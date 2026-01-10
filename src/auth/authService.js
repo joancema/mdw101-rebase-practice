@@ -13,3 +13,11 @@ class AuthService {
     }
 }
 module.exports = AuthService;
+
+    login(email, password) {
+        const user = this.users.find(u => u.email === email);
+        if (user && user.password === password) {
+            return { success: true, user };
+        }
+        return { success: false, error: 'Invalid credentials' };
+    }
