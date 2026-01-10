@@ -14,3 +14,19 @@ Sistema de autenticación para aplicaciones web.
 npm install
 npm start
 ```
+
+## Tests
+
+```bash
+npm test
+```
+
+## Estructura
+
+```
+src/
+├── auth/       # Autenticación
+├── ui/         # Componentes UI
+├── api/        # Endpoints REST
+└── config/     # Configuración
+```
